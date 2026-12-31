@@ -1,0 +1,5 @@
+name,action,log_end,security_profile
+web,allow,yes,strict
+legacy,allow,no,none
+internal,allow,,
+block,deny,,
